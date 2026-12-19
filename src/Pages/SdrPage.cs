@@ -2,7 +2,7 @@
 // Copyright 2026 Andrii Orlov (DeadSue). Licensed under the Apache License, Version 2.0.
 // Modified 2026 by DMD61 (Victory61): the page switches Windows HDR off by itself (SDR calibration needs it off);
 // guided sensor dialogs (place / remove, room light); version 12–16: steps in the order they are done (optional room light
-// first); Standard / Advanced / Maximum modes with the patch counts of Calibrite PROFILER (119 / 211 / 461) and the
+// first); Standard / Advanced / Maximum modes with 119 / 211 / 461 patches and the
 // estimated time; firewall rules added before the sensor is placed; no message while the sensor is on the screen
 // (luminance limited automatically, profile set as the display default by the app, summary at the end); phase X of N.
 using System;
@@ -64,7 +64,7 @@ namespace HDRDisplayCalibrate.Pages
                 Ui.Field(S.T("White luminance, cd/m²", "Яскравість білого, кд/м²"), _nits, S.T("Empty = native (maximum)", "Порожньо = рідна (максимум)"), tip: S.T("Target brightness of white: around 120 for a normal room, 80–100 for a dark room.", "Цільова яскравість білого: близько 120 для звичайної кімнати, 80–100 для темної.")),
                 Ui.Field(S.T("Tone curve", "Тональна крива"), _curve, tip: S.T("How greys rise from black to white: 2.2 for PC and games, 2.4 or BT.1886 for video in a dark room, sRGB for the exact sRGB curve.", "Як сірі зростають від чорного до білого: 2.2 для ПК та ігор, 2.4 або BT.1886 для відео в темній кімнаті, sRGB — точна крива sRGB."))));
             Body.Children.Add(Ui.Card(Ui.H2(S.T("Quality", "Якість")),
-                Ui.Field(S.T("Mode", "Режим"), Ui.Row(_mode, _modeInfo), tip: S.T("Standard uses the standard patch set of Calibrite PROFILER (119 patches); Advanced and Maximum its larger sets (211 and 461) and calibrate the grey scale more finely.", "Стандарт використовує стандартний набір патчів Calibrite PROFILER (119 патчів); Розширений і Максимум — більші набори (211 і 461) і точніше калібрують сіру шкалу.")),
+                Ui.Field(S.T("Mode", "Режим"), Ui.Row(_mode, _modeInfo), tip: S.T("Standard measures 119 patches; Advanced and Maximum use larger sets (211 and 461 patches) and calibrate the grey scale more finely.", "Стандарт вимірює 119 патчів; Розширений і Максимум використовують більші набори (211 і 461 патч) і точніше калібрують сіру шкалу.")),
                 _install, _verify,
                 Ui.Row(Ui.Btn(S.T("Start calibration", "Почати калібрування"), Run, true, "", tip: S.T("Runs the calibration and profiling. Keep the sensor on the screen; Esc cancels.", "Запускає калібрування і профілювання. Датчик має бути на екрані; Esc скасовує.")))));
             Body.Children.Add(_result);

@@ -89,3 +89,7 @@ Modifications by DMD61 (Victory61), 2026:
   corner of the screen shows the white measured live while the user changes the brightness, without touching the sensor
   (src/Pages/BrightnessCheck.cs, src/Pages/SdrPage.cs); the summary says when the screen was left much brighter than the
   target; Italian strings (src/i18n/it.json).
+- Version 17 = 0.3.0-DMD61.17: the strings added by this mod are translated into all the other languages of the app
+  (Chinese, Hindi, Spanish, Arabic, French, Bengali, Portuguese, German, Indonesian), also the names of the 24 colours
+  of the test patterns (src/i18n/*.json); the tooltip of the SDR mode no longer names another product
+  (src/Pages/SdrPage.cs). Translations made with AI: corrections are welcome.

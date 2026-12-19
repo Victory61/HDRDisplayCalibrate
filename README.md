@@ -58,7 +58,8 @@ with guided steps for the probe, ArgyllCMS bundled and an Italian translation.
 * Profile named with monitor model, date and time; the report is saved automatically; the work folder is
   removed at the end (you are asked first).
 
-**Italian translation** of the whole interface. New strings added by this mod are in English and Italian only.
+**Italian translation** of the whole interface; the new strings of this mod are also translated into all the other
+languages of the app (AI translations: corrections are welcome).
 
 Tested on an LG UltraGear (HDR) with a Calibrite Display Pro: HDR 24-colour check ΔE2000 average 0.96, max 2.06.
 
@@ -142,7 +143,8 @@ misura lo schermo e crea un profilo **MHC2** nativo di Windows per l'HDR e un pr
 * **SDR:** tre modalità (Standard, Avanzata, Massima: 119 / 211 / 461 patch) con il tempo stimato, misurazione
   facoltativa della luce ambientale, controllo guidato della luminosità, avanzamento sulla finestra delle patch,
   profilo con nome del monitor, data e ora, report salvato in automatico.
-* Interfaccia completamente in italiano.
+* Interfaccia completamente in italiano; le frasi nuove di questa versione sono tradotte anche in tutte le altre lingue
+  del programma (traduzioni fatte con l'IA: le correzioni sono benvenute).
 
 **Installazione:** scarica l'installer da [Releases](../../releases/latest) ed eseguilo; ArgyllCMS è già incluso.
 L'installer non è firmato: se Windows mostra un avviso, clicca **Ulteriori informazioni → Esegui comunque**.

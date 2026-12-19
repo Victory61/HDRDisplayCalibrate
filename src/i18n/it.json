@@ -638,7 +638,6 @@
  "f5f93eaa": "Report salvato: ",
  "c92c6d01": "Illuminamento della stanza usato per adattare la curva di tono. Lo compila il pulsante «Misurazione luce ambientale».",
  "b91ca976": "Standard (come Calibrite PROFILER)",
- "be487b51": "Standard usa il set di patch standard di Calibrite PROFILER (119 patch); Avanzata e Massima i suoi set più grandi (211 e 461) e calibrano la scala di grigi in modo più fine.",
  "6110eee0": "Non è stato possibile salvare il report: usa Esporta report nella pagina Verifica e report.",
  "015e2ef4": "{0} patch per il profilo",
  "9a4df721": "{0} patch per il profilo + {1} per la verifica",
@@ -663,5 +662,6 @@
  "8fef007e": "Lo schermo era molto più luminoso dell'obiettivo ({0:F0} cd/m² invece di {1:F0}): la calibrazione lo abbassa, ma il nero resta più chiaro e si perdono alcuni livelli di grigio. Per il risultato migliore abbassa la luminosità dello schermo e ripeti la calibrazione.",
  "88cdda65": "Troppo luminoso: abbassa la luminosità dello schermo finché il valore diventa verde. Uno schermo molto più luminoso dell'obiettivo perde contrasto (nero più chiaro) e livelli di grigio.",
  "76b64d88": "Troppo scuro: alza la luminosità dello schermo finché il valore diventa verde. Se non si può alzare di più, premi Continua comunque: il programma calibra alla luminanza massima che lo schermo raggiunge.",
- "8f9daacc": "Bianco ora: {0:F0} cd/m² · obiettivo {1:F0} cd/m²"
+ "8f9daacc": "Bianco ora: {0:F0} cd/m² · obiettivo {1:F0} cd/m²",
+ "bc3e650d": "Standard misura 119 patch; Avanzata e Massima usano set più grandi (211 e 461 patch) e calibrano la scala di grigi in modo più fine."
 }
