@@ -25,8 +25,7 @@ with guided steps for the probe, ArgyllCMS bundled and an Italian translation.
   <a href="#-install">Install</a> ·
   <a href="#-hdr-in-windows-what-to-know">HDR notes</a> ·
   <a href="#-build">Build</a> ·
-  <a href="#-license-and-credit">License</a> ·
-  <a href="#-in-italiano">Italiano</a>
+  <a href="#-license-and-credit">License</a>
 </h4>
 
 > [!NOTE]
@@ -134,30 +133,3 @@ Modifications by DMD61, made with the help of Claude (AI). This mod is not endor
 
 ArgyllCMS (AGPL-3.0, by Graeme W. Gill) is included as unmodified command-line tools; its source code is available at
 [argyllcms.com](https://www.argyllcms.com/).
-
----
-
-## 🇮🇹 In italiano
-
-**Calibrazione di monitor SDR e HDR in Windows con un normale colorimetro.** Versione modificata da DMD61 di
-[HDRDisplayCalibrate](https://github.com/AndriyOrlov/HDRDisplayCalibrate) di Andrii Orlov (DeadSue). Il programma
-misura lo schermo e crea un profilo **MHC2** nativo di Windows per l'HDR e un profilo **ICC** per l'SDR.
-
-**Cosa aggiunge questa versione**
-
-* Finestre guidate per la sonda: dove posizionarla, promemoria tra i passaggi, quando toglierla.
-* ArgyllCMS incluso nell'installazione; regole del firewall create una sola volta.
-* **HDR:** controllo iniziale della luminosità, curve dei grigi levigate (niente banding), controllo a 24 colori
-  (ΔE2000), report salvato in automatico, pagina dei pattern di prova, ripristino della luminosità SDR alla chiusura.
-* **SDR:** tre modalità (Standard, Avanzata, Massima: 119 / 211 / 461 patch) con il tempo stimato, misurazione
-  facoltativa della luce ambientale, controllo guidato della luminosità, avanzamento sulla finestra delle patch,
-  profilo con nome del monitor, data e ora, report salvato in automatico.
-* Interfaccia in 16 lingue: aggiunti italiano, giapponese, coreano, russo e polacco, e le frasi nuove di questa versione
-  sono tradotte in tutte le lingue (traduzioni fatte con l'IA: le correzioni sono benvenute).
-
-**Installazione:** scarica l'installer da [Releases](../../releases/latest) ed eseguilo; ArgyllCMS è già incluso.
-L'installer non è firmato: se Windows mostra un avviso, clicca **Ulteriori informazioni → Esegui comunque**.
-Serve Windows 11 e un colorimetro supportato da ArgyllCMS.
-
-Licenza Apache 2.0. Basato su **HDRDisplayCalibrate di Andrii Orlov (DeadSue)**; modifiche di DMD61 realizzate con
-l'aiuto di Claude (IA). Questa versione non è approvata dall'autore originale.
