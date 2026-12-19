@@ -81,7 +81,7 @@ All the features of the original app are kept:
 
 ## 📸 Screenshots
 
-Screenshots of the mod (interface shown in English):
+Screenshots of the mod:
 
 <table>
   <tr>
