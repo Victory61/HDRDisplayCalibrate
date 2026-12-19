@@ -81,13 +81,15 @@ All the features of the original app are kept:
 
 ## 📸 Screenshots
 
-Screenshots of the original version:
+Screenshots of the mod (interface shown in English):
 
 <p align="center">
-  <img src="docs/hdr.png" width="49%" alt="HDR calibration wizard">
-  <img src="docs/gamut.png" width="49%" alt="Gamut coverage">
-  <img src="docs/live.png" width="49%" alt="Live meter">
-  <img src="docs/lut.png" width="49%" alt="3D LUT export">
+  <img src="docs/screenshots/04_hdr_calibration.png" width="49%" alt="HDR calibration wizard">
+  <img src="docs/screenshots/03a_sdr_calibration.png" width="49%" alt="SDR calibration">
+  <img src="docs/screenshots/02_live_meter.png" width="49%" alt="Live meter">
+  <img src="docs/screenshots/08_gamut.png" width="49%" alt="Gamut coverage">
+  <img src="docs/screenshots/09_3d_lut.png" width="49%" alt="3D LUT export">
+  <img src="docs/screenshots/06_verify_and_report.png" width="49%" alt="Verify and report">
 </p>
 
 ## 📦 Install
