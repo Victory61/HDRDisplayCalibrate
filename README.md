@@ -83,14 +83,20 @@ All the features of the original app are kept:
 
 Screenshots of the mod (interface shown in English):
 
-<p align="center">
-  <img src="docs/screenshots/04_hdr_calibration.png" width="49%" alt="HDR calibration wizard">
-  <img src="docs/screenshots/03a_sdr_calibration.png" width="49%" alt="SDR calibration">
-  <img src="docs/screenshots/02_live_meter.png" width="49%" alt="Live meter">
-  <img src="docs/screenshots/08_gamut.png" width="49%" alt="Gamut coverage">
-  <img src="docs/screenshots/09_3d_lut.png" width="49%" alt="3D LUT export">
-  <img src="docs/screenshots/06_verify_and_report.png" width="49%" alt="Verify and report">
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/screenshots/04_hdr_calibration.png" alt="HDR calibration wizard"></td>
+    <td width="50%" valign="top"><img src="docs/screenshots/03a_sdr_calibration.png" alt="SDR calibration"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/screenshots/02_live_meter.png" alt="Live meter"></td>
+    <td width="50%" valign="top"><img src="docs/screenshots/08_gamut.png" alt="Gamut coverage"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/screenshots/09_3d_lut.png" alt="3D LUT export"></td>
+    <td width="50%" valign="top"><img src="docs/screenshots/06_verify_and_report.png" alt="Verify and report"></td>
+  </tr>
+</table>
 
 ## 📦 Install
 
