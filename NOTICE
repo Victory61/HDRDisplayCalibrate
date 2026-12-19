@@ -93,3 +93,6 @@ Modifications by DMD61 (Victory61), 2026:
   (Chinese, Hindi, Spanish, Arabic, French, Bengali, Portuguese, German, Indonesian), also the names of the 24 colours
   of the test patterns (src/i18n/*.json); the tooltip of the SDR mode no longer names another product
   (src/Pages/SdrPage.cs). Translations made with AI: corrections are welcome.
+- Version 18 = 0.3.0-DMD61.18: four new interface languages, Japanese, Korean, Russian and Polish
+  (src/i18n/ja.json, ko.json, ru.json, pl.json; src/I18n.cs), 16 languages in all. Translations made with AI:
+  corrections are welcome.

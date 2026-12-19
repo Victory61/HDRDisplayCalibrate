@@ -1,6 +1,7 @@
 // HDRDisplayCalibrate — SDR/HDR display calibration for Windows.
 // Copyright 2026 Andrii Orlov (DeadSue). Licensed under the Apache License, Version 2.0.
-// Modified 2026 by DMD61 (Victory61): Italian added to the language list (i18n/it.json).
+// Modified 2026 by DMD61 (Victory61): Italian, Japanese, Korean, Russian and Polish added to the language list
+// (i18n/it.json, ja.json, ko.json, ru.json, pl.json).
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -23,6 +24,7 @@ namespace HDRDisplayCalibrate
         {
             ("en", "English"), ("uk", "Українська"), ("zh", "中文（简体）"), ("hi", "हिन्दी"), ("es", "Español"),
             ("ar", "العربية"), ("fr", "Français"), ("bn", "বাংলা"), ("pt", "Português"), ("de", "Deutsch"), ("id", "Bahasa Indonesia"), ("it", "Italiano"),
+            ("ja", "日本語"), ("ko", "한국어"), ("ru", "Русский"), ("pl", "Polski"),
         };
 
         public static string Lang { get; private set; } = "en";
